@@ -1,4 +1,4 @@
-Ons eerste project van het nieuwe jaar was het herontwerpen van onze oude profile card, gebaseerd op het headless CMS en een framework.
+`Ons eerste project van het nieuwe jaar was het herontwerpen van onze oude profile card, gebaseerd op het headless CMS en een framework.`
 
 
 ### Prismic.io (headless CMS) 👤
@@ -14,7 +14,7 @@ Bron: ChatGPT
 ***
 
 
-### Installeren 
+### Installeren 🚀
 
 Ten eerste ben ik naar prismic.io gegaan. Vervolgens heb ik de originele repository van school via GitHub geforkt en geopend met GitHub Desktop.
 
