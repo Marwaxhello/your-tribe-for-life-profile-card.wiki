@@ -1,6 +1,5 @@
 # Instagram Profile Card📱
 
-
 ### Definitions of Done
 Focus sprint 13 - Je hebt al een basis social network voor jouw squad. Breid dit social network uit naar een platform waarop de tribe members elkaar kunnen vinden en ondersteunen. In ieder geval gedurende het begin van jullie carriere als frontend designer & developer.
 
@@ -13,4 +12,6 @@ De focus ligt op team building, samenwerken en hoe je frameworks inzet om een ge
 * Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 * Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 *De code staat op Github en heeft een live url
+
+
 
